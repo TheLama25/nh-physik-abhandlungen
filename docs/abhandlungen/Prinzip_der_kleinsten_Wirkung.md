@@ -22,6 +22,11 @@ Um diese Abhandlung verstehen zu können, sollte man sich das folgende Grundwiss
     - Differenzieren
     - Integrieren
     - Extremalprobleme
+    - Taylorentwicklung
+- Lineare Algebra / Analytische Geometrie
+    - Vektoren
+    - Vektorrechnung
+    - Vektorfelder
 - Partielles Differenzieren
 - Grundlagen Mechanik
     - Newtonsche Beschreibung der Mechanik
@@ -29,5 +34,5 @@ Um diese Abhandlung verstehen zu können, sollte man sich das folgende Grundwiss
 
 ## Vollständige Abhandlung
 
-Aufgrund von Korrekturarbeiten wird die Abhandlung vorerst nicht mehr zur Verfügung stehen. 
+[PDF-Dokument herunterladen (2,4 MB)](../pdfs/Prinzip_der_kleinsten_Wirkung.pdf){ .md-button .md-button--primary }
 
